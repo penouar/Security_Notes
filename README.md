@@ -17,6 +17,11 @@ My cybersecurity study notes and write-ups. Everything here was done on my own l
 \- Pick a capstone idea that mixes cybersecurity, software and AI
 
 
+## Day 0
+- Juice Shop is a shop with planted holes, so I can attack safely. Docker keeps it sealed in a box, and I can delete it any time.
+
+\- Burp sits between my browser and a site, so I can see and change requests.
+
 
 \## Folders
 
